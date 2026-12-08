@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+  <rect width="640" height="280" rx="16" fill="#0f172a"/>
+  <text x="32" y="42" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">oop-labs</text>
+  <text x="32" y="68" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Олексієв Дмитро · КН-32</text>
+  <rect x="32" y="96" width="260" height="56" rx="10" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="48" y="130" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16">README.md</text>
+  <rect x="348" y="96" width="260" height="140" rx="10" fill="#1e293b" stroke="#34d399"/>
+  <text x="364" y="130" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16">init/</text>
+  <text x="364" y="160" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">README.md</text>
+  <text x="364" y="186" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">repo-map.svg</text>
+  <path d="M292 124 H348" stroke="#64748b" stroke-width="2"/>
+</svg>
