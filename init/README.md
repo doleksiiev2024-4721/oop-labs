@@ -57,10 +57,10 @@
 - [цей файл](README.md);
 - [схема папок](repo-map.svg).
 
-Зовнішні матеріали з методички:
+Матеріали Visual Studio Code:
 
-- [документація Markdown у Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown);
-- [шпаргалка команд Git](https://education.github.com/git-cheat-sheet-education.pdf).
+- [Source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview?originUrl=%2Fdocs%2Fsourcecontrol%2Fgithub);
+- [документація Markdown у Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown).
 
 Приклад, як у наступних роботах виглядатиме клас:
 
